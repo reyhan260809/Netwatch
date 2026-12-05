@@ -40,31 +40,31 @@ Netwatch/
 
 ## Installation
 
-Clone the repository:
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/reyhan260809/Netwatch.git
 ```
 
-Enter the project directory:
+### 2. Masuk ke Folder Project
 
 ```bash
 cd Netwatch
 ```
 
-Create a Python virtual environment:
+### 3. Buat Virtual Environment
 
 ```bash
 python3 -m venv .venv
 ```
 
-Activate the virtual environment:
+### 4. Aktifkan Virtual Environment
 
 ```bash
 source .venv/bin/activate
 ```
 
-Install the required dependencies:
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -72,9 +72,9 @@ pip install -r requirements.txt
 
 ## Usage
 
-Netwatch requires two terminal sessions.
+Netwatch membutuhkan dua terminal untuk menjalankan scanner dan dashboard secara bersamaan.
 
-**Terminal 1 – Start the Scanner**
+### Terminal 1 — Menjalankan Scanner
 
 ```bash
 cd Netwatch/scanner
@@ -82,7 +82,9 @@ source ../.venv/bin/activate
 python3 scanner.py
 ```
 
-**Terminal 2 – Start the Dashboard**
+Scanner akan mulai memantau perangkat pada jaringan lokal.
+
+### Terminal 2 — Menjalankan Dashboard
 
 ```bash
 cd Netwatch/scanner
@@ -90,26 +92,13 @@ source ../.venv/bin/activate
 python3 dashboard.py
 ```
 
-Open your browser and visit:
+Setelah dashboard berjalan, buka browser dan kunjungi:
 
 ```text
 http://127.0.0.1:5000
 ```
 
-Keep both processes running while using Netwatch.
-
-Open another terminal, enter the scanner directory, and start the dashboard:
-
-```bash
-cd Netwatch/scanner
-python3 dashboard.py
-```
-
-Open the dashboard in your browser:
-
-```text
-http://127.0.0.1:5000
-```
+**Note:** Scapy may require elevated privileges for network scanning. Only monitor networks and devices you are authorized to manage.
 
 ## Security Notice
 
