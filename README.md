@@ -1,4 +1,4 @@
-# Netwatch
+    # Netwatch
 
 **Netwatch** is a personal network monitoring project built with Python. It helps monitor devices connected to a local network and view their status through a web-based dashboard.
 
@@ -52,14 +52,51 @@ Enter the project directory:
 cd Netwatch
 ```
 
-## Usage
-
-Open a terminal and start the scanner:
+Create a Python virtual environment:
 
 ```bash
-cd scanner
+python3 -m venv .venv
+```
+
+Activate the virtual environment:
+
+```bash
+source .venv/bin/activate
+```
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Usage
+
+Netwatch requires two terminal sessions.
+
+**Terminal 1 – Start the Scanner**
+
+```bash
+cd Netwatch/scanner
+source ../.venv/bin/activate
 python3 scanner.py
 ```
+
+**Terminal 2 – Start the Dashboard**
+
+```bash
+cd Netwatch/scanner
+source ../.venv/bin/activate
+python3 dashboard.py
+```
+
+Open your browser and visit:
+
+```text
+http://127.0.0.1:5000
+```
+
+Keep both processes running while using Netwatch.
 
 Open another terminal, enter the scanner directory, and start the dashboard:
 
