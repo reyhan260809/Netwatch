@@ -127,3 +127,5 @@ Netwatch is an ongoing personal learning project focused on Python programming, 
 
 
 Dashboard Preview
+
+![Netwatch Dashboard](screenshots/dashboard.png)
