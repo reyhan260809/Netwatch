@@ -124,3 +124,7 @@ Netwatch is an ongoing personal learning project focused on Python programming, 
 ---
 
 **Author:** [@reyhan260809](https://github.com/reyhan260809)
+
+## Dashboard Preview
+
+![Netwatch Dashboard](screenshots/Screenshot_2026-12-05_06_25_12.png)
