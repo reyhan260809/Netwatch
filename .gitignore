@@ -1,0 +1,33 @@
+
+# Database lokal
+*.db
+*.sqlite
+*.sqlite3
+
+# Data perangkat pribadi
+known_devices.json
+
+# Log monitoring
+*.log
+scanner/logs/
+
+# File rahasia
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Konfigurasi lokal
+config.local.json
+
+# Editor dan sistem
+.vscode/
+.DS_Store
+
