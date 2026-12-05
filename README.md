@@ -40,25 +40,25 @@ Netwatch/
 
 ## Installation
 
-### 1. Clone Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/reyhan260809/Netwatch.git
 ```
 
-### 2. Masuk ke Folder Project
+### 2. Navigate to the Project Directory
 
 ```bash
 cd Netwatch
 ```
 
-### 3. Buat Virtual Environment
+### 3. Create a Virtual Environment
 
 ```bash
 python3 -m venv .venv
 ```
 
-### 4. Aktifkan Virtual Environment
+### 4. Activate the Virtual Environment
 
 ```bash
 source .venv/bin/activate
@@ -72,9 +72,9 @@ pip install -r requirements.txt
 
 ## Usage
 
-Netwatch membutuhkan dua terminal untuk menjalankan scanner dan dashboard secara bersamaan.
+Netwatch requires two separate terminals to run the scanner and dashboard simultaneously.
 
-### Terminal 1 — Menjalankan Scanner
+### Terminal 1 — Run the Network Scanner
 
 ```bash
 cd Netwatch/scanner
@@ -82,9 +82,9 @@ source ../.venv/bin/activate
 python3 scanner.py
 ```
 
-Scanner akan mulai memantau perangkat pada jaringan lokal.
+The scanner will start monitoring devices on the local network.
 
-### Terminal 2 — Menjalankan Dashboard
+### Terminal 2 — Run the Web Dashboard
 
 ```bash
 cd Netwatch/scanner
@@ -92,7 +92,7 @@ source ../.venv/bin/activate
 python3 dashboard.py
 ```
 
-Setelah dashboard berjalan, buka browser dan kunjungi:
+Once the dashboard is running, open your browser and visit:
 
 ```text
 http://127.0.0.1:5000
